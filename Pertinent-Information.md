@@ -6,6 +6,21 @@
 |3|G.OMKAR|01FE21BAR027|364|01FE21BAR027@kletech.ac.in|
 |4|TABRAZ.R.H|01FE21BAR024|361|01FE21BAR024@kletech.ac.in|
 
+# INTRODUCTION
+ EXPLORATION ENGINEERING HAS GIVEN US AN OPPORTUNITY TO SHOW OUR SKILL.WE BEING TEAM MEMBER AND FUTURE ENGINEERS GONE WORK TOGETHER IN THIS COURSE .WE 
+ EMPHASIS ON MACHINERY SOLUTIONS TO OVER COME DAILY NEEDS REQUIRED BY CIVILIAN USING OUR MATH AND SCIENCE
+
+
+
+
+
+
+
+
+
+
+
+
 # PROJECT SELECTION
 |Serial No.|Project/Ideas|Function/Working|Components|Mechanisms/Principles|Link|Team Number, Roll No. and Name|
 |----------|-------------|----------------|----------|---------------------|----|-----------------|
