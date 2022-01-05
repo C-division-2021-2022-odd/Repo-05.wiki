@@ -1,3 +1,10 @@
+# TEAM MEMBERS
+|SLNO.|NAME|STUDENT USN|ROLL NUMBER|EMAIL ID|
+|1|SOMASHEKHAR.M.T|01FE21BME072|344|01FE21BME072@kletech.ac.in|
+|2|SUPRIT|01FE21BBT030|356|01FE21BBT030@kletech.ac.in|
+|3|G.OMKAR|01FE21BAR027|364|01FE21BAR027@kletech.ac.in|
+|4|TABRAZ.R.H|01FE21BAR024|361|01FE21BAR024@kletech.ac.in|
+
 |Serial No.|Project/Ideas|Function/Working|Components|Mechanisms/Principles|Link|Team Number, Roll No. and Name|
 |----------|-------------|----------------|----------|---------------------|----|-----------------|
 |1.|Domino Stacking Robot|To stack Domino |Motors, Motor batteries, Omnidirectional wheels|GUI and Runtime Manager, Field Planner, Robot Client|https://www.baucomrobotics.com/domino-robot|Team 05, 364, G.Omkar Chary|
