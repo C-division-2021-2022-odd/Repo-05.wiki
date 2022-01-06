@@ -21,6 +21,7 @@
 1.THE MACHINE SHOULD CARRY A MINIMUM WEIGHT
 
 ## PROBLEM DEFINITION
+A machine that can stack multiple pieces at once has four wheels, move in every direction, has a DC power supply. It should move in x,y and z direction. Can be moved easily(portable). It should also has Manual controls and be precise while stacking multiple pieces one over the other. It should bifurcate two different objects. It can hold objects of at least of 5-7 cm. It should also have a backup battery.
 
 
 
